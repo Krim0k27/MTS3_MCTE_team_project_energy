@@ -12,8 +12,8 @@ Real-time Non-Intrusive Load Monitoring (NILM) web application with deep learnin
 
 ```bash
 # Clone and start
-git clone https://github.com/Thetommigun432/MTS3-MCTE-Team-Project-Energy-G1.git
-cd MTS3-MCTE-Team-Project-Energy-G1
+git clone https://github.com/Krim0k27/MTS3_MCTE_team_project_energy.git
+cd MTS3_MCTE_team_project_energy
 
 # Start backend (InfluxDB, Redis, API, Worker, Simulator)
 docker compose up -d
