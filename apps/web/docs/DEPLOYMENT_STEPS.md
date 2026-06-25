@@ -310,8 +310,8 @@ cd frontend
 
 # Create .env.production (already gitignored)
 cat > .env.production << EOF
-VITE_SUPABASE_URL=https://bhdcbvruzvhmcogxfkil.supabase.co
-VITE_SUPABASE_PUBLISHABLE_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJoZGNidnJ1enZobWNvZ3hma2lsIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Njc5NTc4NDgsImV4cCI6MjA4MzUzMzg0OH0.zFAx3Wwz6Gyy9dfCc0xxe9QomaembUI8b4bmM23IrRI
+VITE_SUPABASE_URL=https://your-project-ref.supabase.co
+VITE_SUPABASE_PUBLISHABLE_KEY=your-supabase-anon-key
 VITE_DEMO_MODE=false
 EOF
 
